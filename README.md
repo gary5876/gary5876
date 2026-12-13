@@ -8,6 +8,9 @@
 
 </div>
 
+<!-- THOUGHTS:START -->
+<!-- THOUGHTS:END -->
+
 ## Projects
 
 - [Team18_BE](https://github.com/kakao-tech-campus-3rd-step3/Team18_BE)
