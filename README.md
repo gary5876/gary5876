@@ -9,6 +9,9 @@
 </div>
 
 <!-- THOUGHTS:START -->
+## ✍️ [handwritten-thoughts](https://gary5876.github.io/handwritten-thoughts/)
+
+- 2026-12-14 [클로드에 너무 취해있던 것 같다](https://gary5876.github.io/handwritten-thoughts/2026-12-14-1748/)
 <!-- THOUGHTS:END -->
 
 ## Projects
