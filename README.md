@@ -11,6 +11,8 @@
 <!-- THOUGHTS:START -->
 ## ✍️ [handwritten-thoughts](https://gary5876.github.io/handwritten-thoughts/)
 
+- 2026-12-24 [수치로 증명해야한다는 말](https://gary5876.github.io/handwritten-thoughts/2026-12-24-1641/)
+- 2026-12-24 [본질은 도파민이다](https://gary5876.github.io/handwritten-thoughts/2026-12-24-1637/)
 - 2026-12-14 [클로드에 너무 취해있던 것 같다](https://gary5876.github.io/handwritten-thoughts/2026-12-14-1748/)
 <!-- THOUGHTS:END -->
 
