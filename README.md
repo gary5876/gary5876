@@ -11,6 +11,7 @@
 <!-- THOUGHTS:START -->
 ## ✍️ [handwritten-thoughts](https://gary5876.github.io/handwritten-thoughts/)
 
+- 2026-12-28 [실력은 결국 돈으로 증명해야한다](https://gary5876.github.io/handwritten-thoughts/2026-12-28-0933/)
 - 2026-12-25 [문제 해결을 위해서는 최대한 근본적인 부분부터 정의되어야한다](https://gary5876.github.io/handwritten-thoughts/2026-12-25-2039/)
 - 2026-12-24 [수치로 증명해야한다는 말](https://gary5876.github.io/handwritten-thoughts/2026-12-24-1641/)
 - 2026-12-24 [본질은 도파민이다](https://gary5876.github.io/handwritten-thoughts/2026-12-24-1637/)
